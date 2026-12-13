@@ -7,7 +7,66 @@ stable slug; this index is the entry point.
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
+| **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
+
+---
+
+## Can we know everything?
+
+*What a theory of everything could explain — and why even perfect laws would not make us omniscient*
+
+**Andreas Amundsen** · December 2026 · 17 pages · companion essay
+
+The accessible companion to *The Limits of a Theory of Everything*, written without formal
+notation for a reader with no training in the subject.
+
+**The question.** Suppose the final laws were announced tomorrow and every experiment agreed with
+them. Would the intellectual adventure be over? Not remotely. You might still be unable to
+reconstruct every past event, predict every future decision, decide every mathematical statement,
+explain why these laws rather than others, or establish with certainty that this framework was the
+right one. Some of those gaps are about us. Several are not: they are constraints on any system
+that acquires and uses knowledge under particular logical, computational and physical conditions.
+
+**The distinction that carries the essay.** Three kinds of limit are constantly confused, in both
+directions — by optimists who think every limit is temporary and by sceptics who think every limit
+is fundamental. *Contingent* limits are facts about our history and architecture: finite memories,
+particular senses, a mathematics still being built. *Resource* limits are facts about what any
+physical system can do with finite energy, time and memory. *Structural* limits are facts about the
+logic of the situation. Greater intelligence pushes the first two outward. It does nothing to the
+third.
+
+**How it runs.** A final law describes the rules; it does not describe the world, and the gap
+between the two is not a gap in our instruments. Six distinct projects travel under the name
+"theory of everything," and succeeding at one leaves the others where they were. Evidence may never
+settle which theory is ours; a question can be well-posed and still unanswerable; logic and
+computation impose ceilings that no engineering removes; the observer is inside the universe being
+described, which produces one prediction that cannot be disclosed and one theory that has to
+include itself. It closes by asking what a theory would look like if it carried the six ambitions
+honestly.
+
+### Contents
+
+1. The map and the territory
+2. From maps to laws
+3. What "everything" could mean
+4. Why not just compress everything?
+5. The evidence may never settle everything
+6. When is a question answerable?
+7. The limits of logic
+8. The limits of computation
+9. Possible, practical, affordable
+10. The observer is inside the universe
+11. The prediction that cannot be told
+12. A theory that includes itself
+13. Is there a final explanation?
+14. What greater intelligence changes
+15. A more ambitious understanding of knowledge
+
+### Keywords
+
+theory of everything · epistemology · underdetermination · Gödel · computability · embedded
+observers
 
 ---
 
@@ -16,6 +75,9 @@ stable slug; this index is the entry point.
 *Representation, Inference, and the Embedded Observer*
 
 **Andreas Amundsen** · December 2026 · 9 pages
+
+**Companion:** [Can we know everything?](papers/can-we-know-everything.pdf) — the same argument for
+a general reader, without the formal apparatus.
 
 ### Abstract
 
