@@ -1,14 +1,64 @@
 # Papers
 
-Essays and preprints by Andreas Amundsen, in PDF. Each work lives in [`papers/`](papers/) under a
-stable slug; this index is the entry point.
+Essays, a short book, and preprints by Andreas Amundsen, in PDF. Each work lives in
+[`papers/`](papers/) under a stable slug; this index is the entry point.
 
 ## Index
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
+| **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 36 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
+
+---
+
+## Four Kinds of Impossible
+
+*A short field guide to the limits of what can be ruled out*
+
+**Andreas Amundsen** · December 2026 · 36 pages · short book
+
+The short edition of a longer book by the same title: ten chapters instead of sixteen, 36 pages
+instead of 81, and nothing essential lost. Written for a reader with no training in physics,
+mathematics or philosophy. No equation is required, and the one chapter carrying a little notation
+is built so that it can be walked around.
+
+**The thesis.** "You cannot" does at least four different jobs. A **theorem** forbids something
+outright — no cleverness helps. A **budget** forbids it at a price, and the price can change. A
+**definition** forbids it because the words are arranged that way, which is true and empty. And
+**nobody has built it yet**, the weakest claim of the four and the one most often dressed as the
+strongest. Nearly every argument about ultimate reality goes wrong by sliding between them, always
+in the direction of the strongest, because the strongest kind ends the argument.
+
+**How it runs.** Two answers from the same decade — a hydrogen bomb and the halting problem — open
+the distinction. Then the four kinds; the migration of a single sentence between them; the diagonal
+argument in six costumes, told with a table of digits and no notation; what a cost is and is not;
+the word "observer" and the damage it has done; the method applied outside the seminar room, to
+medicine, machines, politics and oneself; a short history from Gödel to Frauchiger–Renner; the
+thirty-second audit; and a chapter in which the framework is turned on itself and its own
+assumptions are attacked.
+
+### Contents
+
+1. Two answers from the same decade
+2. The four
+3. The migration
+4. One trick, six costumes
+5. What a cost is not
+6. The word
+7. Outside the seminar room
+8. A short history of the walls
+9. The audit
+10. How this fails
+- Coda: the frame
+- Appendix: the four kinds at a glance
+- Sources and further reading
+
+### Keywords
+
+four kinds of impossibility · no-go theorems · diagonal argument · Gödel · measurement problem ·
+observational equivalence · science communication
 
 ---
 
