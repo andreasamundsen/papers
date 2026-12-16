@@ -1,15 +1,83 @@
 # Papers
 
-Essays, a short book, and preprints by Andreas Amundsen, in PDF. Each work lives in
+Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 [`papers/`](papers/) under a stable slug; this index is the entry point.
 
 ## Index
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
+| **The Configurable Mind** — Access, allocation, and the reorganization of parallel neural computation | Cognitive science, neuroscience, philosophy of mind | Dec 2026 | 59 pp. | [PDF](papers/the-configurable-mind.pdf) |
 | **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 36 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
+
+---
+
+## The Configurable Mind
+
+*Access, allocation, and the reorganization of parallel neural computation*
+
+**Andreas Amundsen** · December 2026 · 59 pages · paper
+
+The mind is usually pictured as a single reasoner with a hidden assistant. This paper argues
+instead that it is a massively parallel, partially accessible, unusually *configurable* system:
+many specialized processes run concurrently, exchange selected signals through narrow channels,
+and become available to report, memory and deliberate control to very different degrees.
+
+**Where it comes from.** A synthesis of five conceptual essays written in December 2026 — on the
+massively parallel mind, the cognitive economy, recruiting the brain's specialized computations, a
+taxonomy of cognitive actions, and the conscious–unconscious divide. It keeps their claims, formal
+sketches, tables and caveats, replaces five overlapping vocabularies with one, and arranges the
+material as a single argument. A research-oriented synthesis, not a systematic review; the
+taxonomies are proposed factorizations rather than claims of biological exhaustiveness.
+
+**The thesis.** Cognitive improvement is partly a problem of discovering, stabilizing and selecting
+useful network configurations — pursued not by making all processing conscious or by raising raw
+capacity, but by designing representations and allocation policies that let existing computations
+be recruited more effectively.
+
+**Evidential status.** Each strand is labelled rather than blurred: parallel computation, selective
+communication and task-specific reorganization are established; the value of better organization
+and learned control policies is a reasonable inference; substantial far transfer from a coordinated
+program is an open hypothesis; and high-resolution neural engineering of general cognitive
+performance remains speculative.
+
+### Contents
+
+**I. Access and the architecture of mind**
+1. Beyond the conscious–unconscious divide
+2. Access profiles, access topology, and ignition
+3. An interaction grammar for parallel cognition
+4. Timescales, autonomy, and the limits of nonconscious cognition
+5. Attention, automaticity, and introspection
+
+**II. The repertoire of cognitive actions**
+6. A taxonomy of cognitive actions
+7. Primitives, compounds, and the control of cognition
+8. The latent computational repertoire
+9. Representational translation
+
+**III. The allocation of mental resources**
+10. The brain as a resource-allocation system
+11. From abstract model to cognitive policy
+12. The internal economy and the problem of transfer
+
+**IV. Self-reconfiguration**
+13. The space of possible configurations
+14. Self-reconfiguration as meta-learning
+15. Degrees of self-programming and the design of interfaces
+
+**V. Evidence, limits, and conclusions**
+16. Evidence and testable hypotheses
+17. Limits, tradeoffs, and the epistemology of enhancement
+18. Conclusion: the configurable mind
+- Note on sources
+
+### Keywords
+
+neural interaction · conscious access · cognitive actions · representational translation ·
+metareasoning · cognitive reconfiguration
 
 ---
 
