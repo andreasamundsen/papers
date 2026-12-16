@@ -7,10 +7,73 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
+| **The Configurable Mind: A Plain-Language Companion** — How your brain shares the work, and how you can help it do better · *companion book* | Cognitive science, neuroscience, general reader | Dec 2026 | 107 pp. | [PDF](papers/the-configurable-mind-companion.pdf) |
 | **The Configurable Mind** — Access, allocation, and the reorganization of parallel neural computation | Cognitive science, neuroscience, philosophy of mind | Dec 2026 | 59 pp. | [PDF](papers/the-configurable-mind.pdf) |
 | **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 36 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
+
+---
+
+## The Configurable Mind: A Plain-Language Companion
+
+*How your brain shares the work — and how you can help it do better*
+
+**Andreas Amundsen** · December 2026 · 107 pages · companion book
+
+The plain-language companion to *The Configurable Mind*. It keeps the argument and drops the
+apparatus: no equations, no technical notation, and as little jargon as could be managed.
+
+**The picture.** Your mind is not a single instrument played by a single player. It is a large,
+busy organisation of specialists, most of whose work happens out of sight. What you experience as
+thinking, deciding and remembering is the result of many processes sharing information, competing
+for attention, and occasionally changing how they work together. And that organisation is not
+fixed: it can be rearranged — not at will, not without cost, and not into any shape you like, but
+far more than the ordinary picture suggests.
+
+**The comparison that runs through it.** A big-city newsroom on the night of a breaking story:
+desks with narrow expertise, drafts passed upward, most stories cut or folded into something else,
+and a front page that is the outcome of many local decisions with no editor-in-chief anywhere.
+The comparison is not a scientific theory. It is a way of keeping several facts in view at once.
+
+**What it covers.** What reaches the front of your mind and what stays in the back rooms; the
+toolkit of mental moves you already have, and why they are recipes rather than talents; the budget
+of attention and why insights do not travel; and how to remake your own mind — ending with an
+appendix that states the evidence in plain terms and separates what is known from what is guessed.
+
+### Contents
+
+- Introduction: The Newsroom in Your Head
+
+**I. What Reaches the Front of Your Mind**
+1. The Shape in the Dark
+2. The Back Rooms
+3. Why Things Click
+4. What the Backstage Can Do
+
+**II. The Toolkit You Didn't Know You Had**
+5. A Periodic Table of Mental Moves
+6. Recipes, Not Talents
+7. Borrowed Machinery
+8. Speaking Your Brain's Language
+
+**III. The Budget of Attention**
+9. The Scarcest Resource
+10. Models That Change What You See
+11. Why Insights Don't Travel
+
+**IV. Remaking Your Own Mind**
+12. The Map of the Possible
+13. The Ladder
+14. The Art of the Interface
+15. What We Know, What We Guess, What We Hope
+- Epilogue: Knowing When to Think Like an Economist
+- Appendix: The Evidence in Plain Terms
+
+### Keywords
+
+conscious access · attention · cognitive actions · cognitive economy · metareasoning · cognitive
+reconfiguration · popular science
 
 ---
 
@@ -19,6 +82,9 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 *Access, allocation, and the reorganization of parallel neural computation*
 
 **Andreas Amundsen** · December 2026 · 59 pages · paper
+
+**Companion:** [A Plain-Language Companion](papers/the-configurable-mind-companion.pdf) — the same
+argument for a general reader, with no equations and no notation.
 
 The mind is usually pictured as a single reasoner with a hidden assistant. This paper argues
 instead that it is a massively parallel, partially accessible, unusually *configurable* system:
