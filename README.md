@@ -9,7 +9,7 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 | --- | --- | --- | --- | --- |
 | **The Configurable Mind: A Plain-Language Companion** — How your brain shares the work, and how you can help it do better · *companion book* | Cognitive science, neuroscience, general reader | Dec 2026 | 94 pp. | [PDF](papers/the-configurable-mind-companion.pdf) |
 | **The Configurable Mind** — Access, allocation, and the reorganization of parallel neural computation | Cognitive science, neuroscience, philosophy of mind | Dec 2026 | 59 pp. | [PDF](papers/the-configurable-mind.pdf) |
-| **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 36 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
+| **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 31 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
 
@@ -151,9 +151,9 @@ metareasoning · cognitive reconfiguration
 
 *A short field guide to the limits of what can be ruled out*
 
-**Andreas Amundsen** · December 2026 · 36 pages · short book
+**Andreas Amundsen** · December 2026 · 31 pages · short book
 
-The short edition of a longer book by the same title: ten chapters instead of sixteen, 36 pages
+The short edition of a longer book by the same title: ten chapters instead of sixteen, 31 pages
 instead of 81, and nothing essential lost. Written for a reader with no training in physics,
 mathematics or philosophy. No equation is required, and the one chapter carrying a little notation
 is built so that it can be walked around.
