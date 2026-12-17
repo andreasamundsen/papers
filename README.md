@@ -7,7 +7,7 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
-| **The Configurable Mind: A Plain-Language Companion** — How your brain shares the work, and how you can help it do better · *companion book* | Cognitive science, neuroscience, general reader | Dec 2026 | 107 pp. | [PDF](papers/the-configurable-mind-companion.pdf) |
+| **The Configurable Mind: A Plain-Language Companion** — How your brain shares the work, and how you can help it do better · *companion book* | Cognitive science, neuroscience, general reader | Dec 2026 | 94 pp. | [PDF](papers/the-configurable-mind-companion.pdf) |
 | **The Configurable Mind** — Access, allocation, and the reorganization of parallel neural computation | Cognitive science, neuroscience, philosophy of mind | Dec 2026 | 59 pp. | [PDF](papers/the-configurable-mind.pdf) |
 | **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 36 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
@@ -19,7 +19,7 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 
 *How your brain shares the work — and how you can help it do better*
 
-**Andreas Amundsen** · December 2026 · 107 pages · companion book
+**Andreas Amundsen** · December 2026 · 94 pages · companion book
 
 The plain-language companion to *The Configurable Mind*. It keeps the argument and drops the
 apparatus: no equations, no technical notation, and as little jargon as could be managed.
