@@ -7,11 +7,73 @@ Papers, essays, and a short book by Andreas Amundsen, in PDF. Each work lives in
 
 | Title | Domain | Date | Length | File |
 | --- | --- | --- | --- | --- |
+| **The World Within the World** — Toward a General Theory of Embedded Representation and the Limits of Knowledge | Foundations of physics, epistemology, philosophy of science | Dec 2026 | 45 pp. | [PDF](papers/the-world-within-the-world.pdf) |
 | **The Configurable Mind: A Plain-Language Companion** — How your brain shares the work, and how you can help it do better · *companion book* | Cognitive science, neuroscience, general reader | Dec 2026 | 94 pp. | [PDF](papers/the-configurable-mind-companion.pdf) |
 | **The Configurable Mind** — Access, allocation, and the reorganization of parallel neural computation | Cognitive science, neuroscience, philosophy of mind | Dec 2026 | 59 pp. | [PDF](papers/the-configurable-mind.pdf) |
 | **Four Kinds of Impossible** — A short field guide to the limits of what can be ruled out · *short book* | Foundations, philosophy of science, general reader | Dec 2026 | 31 pp. | [PDF](papers/four-kinds-of-impossible-short.pdf) |
 | **Can we know everything?** — What a theory of everything could explain, and why even perfect laws would not make us omniscient · *companion essay* | Foundations of physics, epistemology, general reader | Dec 2026 | 17 pp. | [PDF](papers/can-we-know-everything.pdf) |
 | **The Limits of a Theory of Everything** — Representation, Inference, and the Embedded Observer | Foundations of physics, epistemology, mathematical logic | Dec 2026 | 9 pp. | [PDF](papers/limits-of-theories-of-everything.pdf) |
+
+---
+
+## The World Within the World
+
+*Toward a General Theory of Embedded Representation and the Limits of Knowledge*
+
+**Andreas Amundsen** · December 2026 · 45 pages · paper
+
+Every system capable of investigating reality is itself part of reality. Its observations are
+physical events, its representations occupy physical resources, and its conclusions may influence
+the very processes it attempts to understand. That condition of embeddedness has consequences for
+what can be observed, represented, predicted, explained and known — and the impossibility of
+certain forms of complete knowledge does not imply that knowledge must be approximate, subjective
+or unreliable.
+
+**The argument.** Drawing on mathematical logic, information theory, dynamical systems, control
+theory, epistemology and the physics of computation, the paper separates several fundamentally
+different limits of knowledge rather than lumping them under one word. A mathematical treatment
+built on observational equivalence, quotient structures and task-relative representation shows how
+exact knowledge of particular properties can coexist with irreducible ignorance of underlying
+states. The framework is then extended to active observation, competing world models,
+self-representation, causal reflexivity and resource-bounded intelligence.
+
+**The proposal.** Knowledge should be understood not as the construction of an increasingly
+complete internal replica of reality, but as the discovery and exploitation of reliable
+correspondences between the structures, transformations and possibilities of a world and those of
+systems embedded within it. That gives a constructive account of scientific knowledge while
+marking the limits of theories that claim to describe reality in its entirety.
+
+### Contents
+
+1. Introduction
+2. The observer is part of the territory
+3. A minimal mathematical model of embedded observation
+4. Exact knowledge without complete representation
+5. Representation is relative to a family of questions
+6. From static representation to dynamical knowledge
+7. Observation is a process, not merely a snapshot
+8. Active observation and the expansion of knowledge
+9. Information, compression, and uncertainty
+10. Knowledge for action
+11. Self-representation and its limitations
+12. Reflexive prediction
+13. Logical and semantic limits
+14. The physical cost of knowledge
+15. The limits of computational prediction
+16. Models of reality and observational equivalence
+17. Structural realism and the grounding of representation
+18. What would a theory of everything establish?
+19. Embedded intelligence
+20. The space of accessible realities
+21. A research program
+22. Objections and qualifications
+23. Conclusion
+- References
+
+### Keywords
+
+embedded observers · epistemology · structural realism · self-reference · information theory ·
+observability · representation · computational limits · scientific realism · abstraction
 
 ---
 
